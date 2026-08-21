@@ -1,0 +1,4 @@
+interface:
+  display_name: "LHC Documented Project Development"
+  short_description: "Architecture, README, and EXP evidence loop"
+  default_prompt: "Use $lhc-project to structure this project and keep implementation, validation, README files, and experiment records synchronized."
